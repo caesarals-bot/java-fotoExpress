@@ -1,5 +1,8 @@
 # 📸 FotoExpres - Sistema de Alquiler de Cámaras
 
+[![Java](https://img.shields.io/badge/Java-17+-orange.svg)](https://www.oracle.com/java/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
 Sistema de gestión de alquiler de cámaras fotográficas desarrollado en Java con arquitectura MVC (Modelo-Vista-Controlador).
 
 ## 🚀 Características
@@ -51,6 +54,12 @@ src/
    java -cp bin MainApp
    ```
 
+## 🛠️ Tecnologías Utilizadas
+- Lenguaje: Java 17
+- Patrones de Diseño: MVC, Inyección de Dependencias
+- Herramientas: Maven, Git
+- Control de Versiones: Git
+
 ## 🎮 Uso
 
 El sistema presenta un menú interactivo con las siguientes opciones:
@@ -87,4 +96,4 @@ Este proyecto está bajo la Licencia MIT. Ver el archivo [LICENSE](LICENSE) para
 
 ---
 
-Desarrollado con ❤️ por [Tu Nombre] para FotoExpres © 2025
+Desarrollado con ❤️ por Cesar Londoño para FotoExpres © 2025 Para la materia de POO de Ingenieria Informatica
